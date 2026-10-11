@@ -78,10 +78,10 @@ DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql_psycopg2',
             'NAME': 'books',
-            'USER': 'postgres',
-            'PASSWORD': os.environ['POSTGRESS_SECRET_KEY'],
-            'HOST': 'localhost',
-            'PORT': '',
+            'USER': 'root',
+            'PASSWORD': '93AGAfcKv4zRETp2',  # os.environ['RDS_SECRET_KEY'],
+            'HOST': 'books.cdvhxtpsfceo.us-west-2.rds.amazonaws.com',
+            'PORT': '5432',
     }
 }
 
